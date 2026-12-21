@@ -1,0 +1,502 @@
+[
+ {
+  "asof_month": "2023-01",
+  "asof_ts": 1672531200,
+  "members": 81,
+  "delisted_members": 51,
+  "live_members": 30,
+  "delisted_sample": [
+   "ACAUSDT",
+   "AKROUSDT",
+   "ALCXUSDT",
+   "ALPACAUSDT",
+   "ALPHAUSDT",
+   "ANTUSDT"
+  ],
+  "coverage": {
+   "asof_month": "2023-01",
+   "members": 81,
+   "present": 81,
+   "missing": [],
+   "delisted_declared": 51,
+   "delisted_present": 51,
+   "delisted_missing": [],
+   "complete": true
+  },
+  "gate": {
+   "status": "PASS",
+   "method": "as-of universe with inactive assets",
+   "source": "binance_vision_monthly_klines_1h",
+   "inactive_declared": 51
+  },
+  "status": "PASS"
+ },
+ {
+  "asof_month": "2023-04",
+  "asof_ts": 1680307200,
+  "members": 81,
+  "delisted_members": 51,
+  "live_members": 30,
+  "delisted_sample": [
+   "ACAUSDT",
+   "AKROUSDT",
+   "ALCXUSDT",
+   "ALPACAUSDT",
+   "ALPHAUSDT",
+   "ANTUSDT"
+  ],
+  "coverage": {
+   "asof_month": "2023-04",
+   "members": 81,
+   "present": 81,
+   "missing": [],
+   "delisted_declared": 51,
+   "delisted_present": 51,
+   "delisted_missing": [],
+   "complete": true
+  },
+  "gate": {
+   "status": "PASS",
+   "method": "as-of universe with inactive assets",
+   "source": "binance_vision_monthly_klines_1h",
+   "inactive_declared": 51
+  },
+  "status": "PASS"
+ },
+ {
+  "asof_month": "2023-07",
+  "asof_ts": 1688169600,
+  "members": 81,
+  "delisted_members": 51,
+  "live_members": 30,
+  "delisted_sample": [
+   "ACAUSDT",
+   "AKROUSDT",
+   "ALCXUSDT",
+   "ALPACAUSDT",
+   "ALPHAUSDT",
+   "ANTUSDT"
+  ],
+  "coverage": {
+   "asof_month": "2023-07",
+   "members": 81,
+   "present": 81,
+   "missing": [],
+   "delisted_declared": 51,
+   "delisted_present": 51,
+   "delisted_missing": [],
+   "complete": true
+  },
+  "gate": {
+   "status": "PASS",
+   "method": "as-of universe with inactive assets",
+   "source": "binance_vision_monthly_klines_1h",
+   "inactive_declared": 51
+  },
+  "status": "PASS"
+ },
+ {
+  "asof_month": "2023-10",
+  "asof_ts": 1696118400,
+  "members": 81,
+  "delisted_members": 51,
+  "live_members": 30,
+  "delisted_sample": [
+   "ACAUSDT",
+   "AKROUSDT",
+   "ALCXUSDT",
+   "ALPACAUSDT",
+   "ALPHAUSDT",
+   "ANTUSDT"
+  ],
+  "coverage": {
+   "asof_month": "2023-10",
+   "members": 81,
+   "present": 81,
+   "missing": [],
+   "delisted_declared": 51,
+   "delisted_present": 51,
+   "delisted_missing": [],
+   "complete": true
+  },
+  "gate": {
+   "status": "PASS",
+   "method": "as-of universe with inactive assets",
+   "source": "binance_vision_monthly_klines_1h",
+   "inactive_declared": 51
+  },
+  "status": "PASS"
+ },
+ {
+  "asof_month": "2024-01",
+  "asof_ts": 1704067200,
+  "members": 81,
+  "delisted_members": 51,
+  "live_members": 30,
+  "delisted_sample": [
+   "ACAUSDT",
+   "AKROUSDT",
+   "ALCXUSDT",
+   "ALPACAUSDT",
+   "ALPHAUSDT",
+   "ANTUSDT"
+  ],
+  "coverage": {
+   "asof_month": "2024-01",
+   "members": 81,
+   "present": 81,
+   "missing": [],
+   "delisted_declared": 51,
+   "delisted_present": 51,
+   "delisted_missing": [],
+   "complete": true
+  },
+  "gate": {
+   "status": "PASS",
+   "method": "as-of universe with inactive assets",
+   "source": "binance_vision_monthly_klines_1h",
+   "inactive_declared": 51
+  },
+  "status": "PASS"
+ },
+ {
+  "asof_month": "2024-04",
+  "asof_ts": 1711929600,
+  "members": 79,
+  "delisted_members": 49,
+  "live_members": 30,
+  "delisted_sample": [
+   "ACAUSDT",
+   "AKROUSDT",
+   "ALCXUSDT",
+   "ALPACAUSDT",
+   "ALPHAUSDT",
+   "ARDRUSDT"
+  ],
+  "coverage": {
+   "asof_month": "2024-04",
+   "members": 79,
+   "present": 79,
+   "missing": [],
+   "delisted_declared": 49,
+   "delisted_present": 49,
+   "delisted_missing": [],
+   "complete": true
+  },
+  "gate": {
+   "status": "PASS",
+   "method": "as-of universe with inactive assets",
+   "source": "binance_vision_monthly_klines_1h",
+   "inactive_declared": 49
+  },
+  "status": "PASS"
+ },
+ {
+  "asof_month": "2024-07",
+  "asof_ts": 1719792000,
+  "members": 76,
+  "delisted_members": 46,
+  "live_members": 30,
+  "delisted_sample": [
+   "ACAUSDT",
+   "AKROUSDT",
+   "ALCXUSDT",
+   "ALPACAUSDT",
+   "ALPHAUSDT",
+   "ARDRUSDT"
+  ],
+  "coverage": {
+   "asof_month": "2024-07",
+   "members": 76,
+   "present": 76,
+   "missing": [],
+   "delisted_declared": 46,
+   "delisted_present": 46,
+   "delisted_missing": [],
+   "complete": true
+  },
+  "gate": {
+   "status": "PASS",
+   "method": "as-of universe with inactive assets",
+   "source": "binance_vision_monthly_klines_1h",
+   "inactive_declared": 46
+  },
+  "status": "PASS"
+ },
+ {
+  "asof_month": "2024-10",
+  "asof_ts": 1727740800,
+  "members": 70,
+  "delisted_members": 40,
+  "live_members": 30,
+  "delisted_sample": [
+   "ACAUSDT",
+   "AKROUSDT",
+   "ALCXUSDT",
+   "ALPACAUSDT",
+   "ALPHAUSDT",
+   "ARDRUSDT"
+  ],
+  "coverage": {
+   "asof_month": "2024-10",
+   "members": 70,
+   "present": 70,
+   "missing": [],
+   "delisted_declared": 40,
+   "delisted_present": 40,
+   "delisted_missing": [],
+   "complete": true
+  },
+  "gate": {
+   "status": "PASS",
+   "method": "as-of universe with inactive assets",
+   "source": "binance_vision_monthly_klines_1h",
+   "inactive_declared": 40
+  },
+  "status": "PASS"
+ },
+ {
+  "asof_month": "2025-01",
+  "asof_ts": 1735689600,
+  "members": 66,
+  "delisted_members": 36,
+  "live_members": 30,
+  "delisted_sample": [
+   "ACAUSDT",
+   "ALCXUSDT",
+   "ALPACAUSDT",
+   "ALPHAUSDT",
+   "ARDRUSDT",
+   "ATAUSDT"
+  ],
+  "coverage": {
+   "asof_month": "2025-01",
+   "members": 66,
+   "present": 66,
+   "missing": [],
+   "delisted_declared": 36,
+   "delisted_present": 36,
+   "delisted_missing": [],
+   "complete": true
+  },
+  "gate": {
+   "status": "PASS",
+   "method": "as-of universe with inactive assets",
+   "source": "binance_vision_monthly_klines_1h",
+   "inactive_declared": 36
+  },
+  "status": "PASS"
+ },
+ {
+  "asof_month": "2025-04",
+  "asof_ts": 1743465600,
+  "members": 60,
+  "delisted_members": 30,
+  "live_members": 30,
+  "delisted_sample": [
+   "ACAUSDT",
+   "ALCXUSDT",
+   "ALPACAUSDT",
+   "ALPHAUSDT",
+   "ARDRUSDT",
+   "ATAUSDT"
+  ],
+  "coverage": {
+   "asof_month": "2025-04",
+   "members": 60,
+   "present": 60,
+   "missing": [],
+   "delisted_declared": 30,
+   "delisted_present": 30,
+   "delisted_missing": [],
+   "complete": true
+  },
+  "gate": {
+   "status": "PASS",
+   "method": "as-of universe with inactive assets",
+   "source": "binance_vision_monthly_klines_1h",
+   "inactive_declared": 30
+  },
+  "status": "PASS"
+ },
+ {
+  "asof_month": "2025-07",
+  "asof_ts": 1751328000,
+  "members": 52,
+  "delisted_members": 22,
+  "live_members": 30,
+  "delisted_sample": [
+   "ACAUSDT",
+   "ALCXUSDT",
+   "ALPHAUSDT",
+   "ARDRUSDT",
+   "ATAUSDT",
+   "BAKEUSDT"
+  ],
+  "coverage": {
+   "asof_month": "2025-07",
+   "members": 52,
+   "present": 52,
+   "missing": [],
+   "delisted_declared": 22,
+   "delisted_present": 22,
+   "delisted_missing": [],
+   "complete": true
+  },
+  "gate": {
+   "status": "PASS",
+   "method": "as-of universe with inactive assets",
+   "source": "binance_vision_monthly_klines_1h",
+   "inactive_declared": 22
+  },
+  "status": "PASS"
+ },
+ {
+  "asof_month": "2025-10",
+  "asof_ts": 1759276800,
+  "members": 48,
+  "delisted_members": 18,
+  "live_members": 30,
+  "delisted_sample": [
+   "ACAUSDT",
+   "ALCXUSDT",
+   "ARDRUSDT",
+   "ATAUSDT",
+   "BIFIUSDT",
+   "CHESSUSDT"
+  ],
+  "coverage": {
+   "asof_month": "2025-10",
+   "members": 48,
+   "present": 48,
+   "missing": [],
+   "delisted_declared": 18,
+   "delisted_present": 18,
+   "delisted_missing": [],
+   "complete": true
+  },
+  "gate": {
+   "status": "PASS",
+   "method": "as-of universe with inactive assets",
+   "source": "binance_vision_monthly_klines_1h",
+   "inactive_declared": 18
+  },
+  "status": "PASS"
+ },
+ {
+  "asof_month": "2026-01",
+  "asof_ts": 1767225600,
+  "members": 47,
+  "delisted_members": 17,
+  "live_members": 30,
+  "delisted_sample": [
+   "ACAUSDT",
+   "ALCXUSDT",
+   "ARDRUSDT",
+   "ATAUSDT",
+   "BIFIUSDT",
+   "CHESSUSDT"
+  ],
+  "coverage": {
+   "asof_month": "2026-01",
+   "members": 47,
+   "present": 47,
+   "missing": [],
+   "delisted_declared": 17,
+   "delisted_present": 17,
+   "delisted_missing": [],
+   "complete": true
+  },
+  "gate": {
+   "status": "PASS",
+   "method": "as-of universe with inactive assets",
+   "source": "binance_vision_monthly_klines_1h",
+   "inactive_declared": 17
+  },
+  "status": "PASS"
+ },
+ {
+  "asof_month": "2026-04",
+  "asof_ts": 1775001600,
+  "members": 43,
+  "delisted_members": 13,
+  "live_members": 30,
+  "delisted_sample": [
+   "ALCXUSDT",
+   "ARDRUSDT",
+   "ATAUSDT",
+   "BIFIUSDT",
+   "COSUSDT",
+   "DEGOUSDT"
+  ],
+  "coverage": {
+   "asof_month": "2026-04",
+   "members": 43,
+   "present": 43,
+   "missing": [],
+   "delisted_declared": 13,
+   "delisted_present": 13,
+   "delisted_missing": [],
+   "complete": true
+  },
+  "gate": {
+   "status": "PASS",
+   "method": "as-of universe with inactive assets",
+   "source": "binance_vision_monthly_klines_1h",
+   "inactive_declared": 13
+  },
+  "status": "PASS"
+ },
+ {
+  "asof_month": "2026-07",
+  "asof_ts": 1782864000,
+  "members": 34,
+  "delisted_members": 4,
+  "live_members": 30,
+  "delisted_sample": [
+   "ALCXUSDT",
+   "ARDRUSDT",
+   "ICXUSDT",
+   "STORJUSDT"
+  ],
+  "coverage": {
+   "asof_month": "2026-07",
+   "members": 34,
+   "present": 34,
+   "missing": [],
+   "delisted_declared": 4,
+   "delisted_present": 4,
+   "delisted_missing": [],
+   "complete": true
+  },
+  "gate": {
+   "status": "PASS",
+   "method": "as-of universe with inactive assets",
+   "source": "binance_vision_monthly_klines_1h",
+   "inactive_declared": 4
+  },
+  "status": "PASS"
+ },
+ {
+  "asof_month": "2026-10",
+  "asof_ts": 1790812800,
+  "members": 30,
+  "delisted_members": 0,
+  "live_members": 30,
+  "coverage": {
+   "asof_month": "2026-10",
+   "members": 30,
+   "present": 30,
+   "missing": [],
+   "delisted_declared": 0,
+   "delisted_present": 0,
+   "delisted_missing": [],
+   "complete": true
+  },
+  "gate": {
+   "status": "NOT_APPLICABLE",
+   "reason": "no pair has delisted as of the archive's final month"
+  },
+  "status": "NOT_APPLICABLE"
+ }
+]
