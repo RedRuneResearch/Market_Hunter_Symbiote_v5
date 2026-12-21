@@ -1,0 +1,168 @@
+{
+  "name": "bounce_native_floor_L6_UP_TREND",
+  "run_at": "2026-12-20 01:23 PM PT",
+  "verdict": "FAIL",
+  "promote_to": "none",
+  "reason": "Hard gates failed or required inputs are missing: G1_holdout, G3_oos_profit_factor, G5_regime, G7_sign_consistency, G9_monte_carlo_dd, G4_oos_trade_count, G6_random_entry.",
+  "setup": {
+    "trades": "/workspace/quant/symbiote_v5_patched/eval_part2/sc_runs/_bounce_native_floor_L6_UP_TREND_trades.csv",
+    "filters": {},
+    "n_trades": 16,
+    "n_is": 14,
+    "n_oos": 2,
+    "window": "2020-03-06 08:00 UTC -> 2025-06-12 15:55 UTC",
+    "costs": "asset class major: 0.10% fee + 0.05% slip per side = 0.30% round trip; already costed 0.00% RT",
+    "regime": "/workspace/quant/regime_tests/sol_regime_ext.csv",
+    "prices": "/workspace/quant/regime_long/prices_1h",
+    "split": "provided_oos_flag",
+    "seed": 42
+  },
+  "metrics": {
+    "is_pf_official": 0.464646464646464,
+    "is_pnl_official": -0.21200000000000024,
+    "oos_pf_official": 0.0,
+    "oos_pnl_official": -0.066,
+    "oos_pf_submitted": 0.0,
+    "oos_pnl_submitted": -0.06,
+    "n_is": 14,
+    "n_oos": 2,
+    "mc_p95_dd": null
+  },
+  "gates": [
+    {
+      "id": "G1_holdout",
+      "name": "Chronological holdout",
+      "status": "FAIL",
+      "threshold": "trailing block, >= 30% of data",
+      "observed": "12.5% holdout, trailing=True",
+      "detail": "Holdout is 2 of 16 trades (12% by count, 11% by calendar span), method=provided_oos_flag, cutoff=2024-11-09 23:00 UTC.",
+      "extra": {
+        "provided_flag": true,
+        "method": "provided_oos_flag",
+        "cutoff_ts": 1731193200.0,
+        "leaked_is_after_cutoff": 0,
+        "per_symbol_leaked": 0,
+        "trailing": true,
+        "n": 16,
+        "n_is": 14,
+        "n_oos": 2,
+        "trade_frac": 0.125,
+        "span_frac": 0.11057400502904709,
+        "holdout_frac": 0.125,
+        "span_start": 1583481600.0,
+        "span_end": 1749556800.0
+      }
+    },
+    {
+      "id": "G2_walk_forward",
+      "name": "Walk-forward",
+      "status": "INCOMPLETE",
+      "threshold": "4 folds, >=3 test folds with >=10 trades, PF >= 1.0",
+      "observed": "16 trades total, not enough to fill 4 folds",
+      "detail": "Need more closed trades before a locked-parameter walk-forward can be scored."
+    },
+    {
+      "id": "G3_oos_profit_factor",
+      "name": "Out-of-sample profit factor",
+      "status": "FAIL",
+      "threshold": "OOS PF >= 1.3 after realistic wallet costs",
+      "observed": "official PF=0.000, as-submitted PF=0.000",
+      "detail": "Official OOS PF 0.000 on 2 trades (total official PnL -0.0660). As-submitted OOS PF 0.000 (total -0.0600). Official PnL = submitted PnL minus the per-trade asset-class round-trip cost. asset class major: 0.10% fee + 0.05% slip per side = 0.30% round trip; already costed 0.00% RT",
+      "extra": {
+        "oos_pf_official": 0.0,
+        "oos_pf_submitted": 0.0,
+        "oos_pnl_official": -0.066,
+        "oos_pnl_submitted": -0.06,
+        "is_pf_official": 0.464646464646464,
+        "is_pnl_official": -0.21200000000000024
+      }
+    },
+    {
+      "id": "G4_oos_trade_count",
+      "name": "Out-of-sample trade count",
+      "status": "FAIL",
+      "threshold": ">=50 live, 30-49 paper only, <30 fail",
+      "observed": "2 OOS trades",
+      "detail": "2 OOS trades is below the 30-trade floor.",
+      "extra": {
+        "n_oos": 2
+      }
+    },
+    {
+      "id": "G5_regime",
+      "name": "Regime robustness",
+      "status": "FAIL",
+      "threshold": "OOS PF >= 1.0 and PnL > 0 in both regimes, >=10 trades each",
+      "observed": "up n=1 PF=0.000 pnl=-0.0330; down n=1 PF=0.000 pnl=-0.0330",
+      "detail": "Needs a profit in both SOL>=EMA200 and SOL<EMA200. up has only 1 trades; down has only 1 trades",
+      "extra": {
+        "regimes": {
+          "up": {
+            "n": 1,
+            "pf": 0.0,
+            "pnl": -0.033
+          },
+          "down": {
+            "n": 1,
+            "pf": 0.0,
+            "pnl": -0.033
+          }
+        },
+        "unlabeled": 0
+      }
+    },
+    {
+      "id": "G6_random_entry",
+      "name": "Beats random entry with the same exits",
+      "status": "INCOMPLETE",
+      "threshold": "OOS total net PnL >= 95th percentile of 500 random-entry / same-hold trials",
+      "observed": "only 2 OOS trades could be matched to a price series",
+      "detail": "Need at least 10 priced OOS trades for a stable random-entry test.",
+      "extra": {
+        "matched": 2
+      }
+    },
+    {
+      "id": "G7_sign_consistency",
+      "name": "In-sample and out-of-sample have the same sign",
+      "status": "FAIL",
+      "threshold": "official total net PnL > 0 in sample AND > 0 out of sample",
+      "observed": "IS -0.2120, OOS -0.0660",
+      "detail": "Official PnL is negative in sample (-0.2120) and out of sample (-0.0660).",
+      "extra": {
+        "is_pnl": -0.21200000000000024,
+        "oos_pnl": -0.066,
+        "is_pnl_submitted": -0.17000000000000018,
+        "oos_pnl_submitted": -0.06
+      }
+    },
+    {
+      "id": "G8_param_stability",
+      "name": "Parameter stability (+/-20%)",
+      "status": "INCOMPLETE",
+      "threshold": "every neighbor within +/-20% has OOS PnL > 0 and OOS PF >= 1.0",
+      "observed": "no params column on the trade list",
+      "detail": "Supply a grid of nearby parameter results (same file or --neighbors) to test stability."
+    },
+    {
+      "id": "G9_monte_carlo_dd",
+      "name": "Monte Carlo drawdown",
+      "status": "FAIL",
+      "threshold": "1000 shuffled OOS paths, 95th percentile max DD <= 20% of starting equity",
+      "observed": "2 OOS trades",
+      "detail": "Need at least 10 OOS trades to estimate a drawdown tail."
+    },
+    {
+      "id": "G10_paper_shadow",
+      "name": "Paper / shadow before small live",
+      "status": "NOT_RUN",
+      "threshold": ">=30 paper trades or 14 days (whichever last); mean slip within 0.50% of assumption; paper PF >= 1.0 and (>= 1.3 or within 20% relative of backtest OOS PF)",
+      "observed": "no paper journal provided (paper/shadow cannot be run from a backtest)",
+      "detail": "NOT_RUN by construction: G10 needs a real paper/shadow journal of the exact version. G1-G9 must pass (or be accepted as paper-conditional) and then a paper journal must be scored before small live. This blocks small live and scale."
+    }
+  ],
+  "demotion": {
+    "kill_if_live_dd_exceeds_mc_p95": null,
+    "kill_if_live_pf_lt_1_over_n": 30
+  }
+}
