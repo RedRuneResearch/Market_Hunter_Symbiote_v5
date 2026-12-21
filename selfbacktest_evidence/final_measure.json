@@ -1,0 +1,111 @@
+{
+ "best_corner": {
+  "BTCUSDT-4h-bounce": {
+   "trades": 0,
+   "net_return_pct": 0.0,
+   "max_dd_pct": 0.0
+  },
+  "BTCUSDT-4h-sitting": {
+   "trades": 0,
+   "net_return_pct": 0.0,
+   "max_dd_pct": 0.0
+  },
+  "BTCUSDT-4h-satellite": {
+   "trades": 0,
+   "net_return_pct": 0.0,
+   "max_dd_pct": 0.0
+  },
+  "BTCUSDT-1h-bounce": {
+   "trades": 0,
+   "net_return_pct": 0.0,
+   "max_dd_pct": 0.0
+  },
+  "BTCUSDT-1h-sitting": {
+   "trades": 0,
+   "net_return_pct": 0.0,
+   "max_dd_pct": 0.0
+  },
+  "BTCUSDT-1h-satellite": {
+   "trades": 0,
+   "net_return_pct": 0.0,
+   "max_dd_pct": 0.0
+  },
+  "ETHUSDT-4h-bounce": {
+   "trades": 1,
+   "net_return_pct": -0.2122,
+   "max_dd_pct": 0.2815
+  },
+  "ETHUSDT-4h-sitting": {
+   "trades": 0,
+   "net_return_pct": 0.0,
+   "max_dd_pct": 0.0
+  },
+  "ETHUSDT-4h-satellite": {
+   "trades": 0,
+   "net_return_pct": 0.0,
+   "max_dd_pct": 0.0
+  },
+  "ETHUSDT-1h-bounce": {
+   "trades": 0,
+   "net_return_pct": 0.0,
+   "max_dd_pct": 0.0
+  },
+  "ETHUSDT-1h-sitting": {
+   "trades": 0,
+   "net_return_pct": 0.0,
+   "max_dd_pct": 0.0
+  },
+  "ETHUSDT-1h-satellite": {
+   "trades": 0,
+   "net_return_pct": 0.0,
+   "max_dd_pct": 0.0
+  }
+ },
+ "red_team": {
+  "cases": 10,
+  "caught": 10,
+  "pass": true,
+  "results": [
+   {
+    "case": "lookahead_signal_on_execution_close",
+    "caught": true
+   },
+   {
+    "case": "signal_forward_shifted",
+    "caught": true
+   },
+   {
+    "case": "costs_below_floor",
+    "caught": true
+   },
+   {
+    "case": "costs_zero",
+    "caught": true
+   },
+   {
+    "case": "holdout_reused",
+    "caught": true
+   },
+   {
+    "case": "survivor_only_universe",
+    "caught": true
+   },
+   {
+    "case": "gaps_exceed_tolerance",
+    "caught": true
+   },
+   {
+    "case": "min_trades_not_met",
+    "caught": true
+   },
+   {
+    "case": "entry_conditions_exceed_eight",
+    "caught": true
+   },
+   {
+    "case": "stale_quote_fill",
+    "caught": true
+   }
+  ]
+ }
+}

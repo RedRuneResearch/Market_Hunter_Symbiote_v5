@@ -1,0 +1,93 @@
+{
+ "BTCUSDT-1h": {
+  "bars": 33598,
+  "tf": "1h",
+  "symbol": "BTCUSDT",
+  "bounce": {
+   "configs_tested": 360,
+   "max_fires": 0,
+   "best_cfg": null,
+   "total_fires": 0
+  },
+  "sitting": {
+   "max_fires": 0,
+   "note": "bid_ask_ratio/ask_depletion absent -> .get(...,0) -> 0>=1.2 false"
+  },
+  "satellite": {
+   "max_fires": 0,
+   "note": "wallet_buys absent from kline archive"
+  }
+ },
+ "BTCUSDT-4h": {
+  "bars": 8399,
+  "tf": "4h",
+  "symbol": "BTCUSDT",
+  "bounce": {
+   "configs_tested": 360,
+   "max_fires": 4,
+   "best_cfg": [
+    12,
+    3,
+    0.06,
+    0.07
+   ],
+   "total_fires": 183
+  },
+  "sitting": {
+   "max_fires": 0,
+   "note": "bid_ask_ratio/ask_depletion absent -> .get(...,0) -> 0>=1.2 false"
+  },
+  "satellite": {
+   "max_fires": 0,
+   "note": "wallet_buys absent from kline archive"
+  }
+ },
+ "ETHUSDT-1h": {
+  "bars": 33598,
+  "tf": "1h",
+  "symbol": "ETHUSDT",
+  "bounce": {
+   "configs_tested": 360,
+   "max_fires": 3,
+   "best_cfg": [
+    12,
+    3,
+    0.06,
+    0.07
+   ],
+   "total_fires": 82
+  },
+  "sitting": {
+   "max_fires": 0,
+   "note": "bid_ask_ratio/ask_depletion absent -> .get(...,0) -> 0>=1.2 false"
+  },
+  "satellite": {
+   "max_fires": 0,
+   "note": "wallet_buys absent from kline archive"
+  }
+ },
+ "ETHUSDT-4h": {
+  "bars": 8399,
+  "tf": "4h",
+  "symbol": "ETHUSDT",
+  "bounce": {
+   "configs_tested": 360,
+   "max_fires": 5,
+   "best_cfg": [
+    12,
+    3,
+    0.12,
+    0.07
+   ],
+   "total_fires": 560
+  },
+  "sitting": {
+   "max_fires": 0,
+   "note": "bid_ask_ratio/ask_depletion absent -> .get(...,0) -> 0>=1.2 false"
+  },
+  "satellite": {
+   "max_fires": 0,
+   "note": "wallet_buys absent from kline archive"
+  }
+ }
+}

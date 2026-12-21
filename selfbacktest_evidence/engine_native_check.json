@@ -1,0 +1,218 @@
+{
+ "BTCUSDT-4h": {
+  "bars": 8399,
+  "genomes": [
+   {
+    "signal": "sitting",
+    "filter": "none",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 2.22
+   },
+   {
+    "signal": "bounce",
+    "filter": "none",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 2.07
+   },
+   {
+    "signal": "bounce",
+    "filter": "trend",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 2.2
+   },
+   {
+    "signal": "bounce",
+    "filter": "trend",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 2.38
+   },
+   {
+    "signal": "sitting",
+    "filter": "none",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 2.33
+   },
+   {
+    "signal": "sitting",
+    "filter": "trend",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 2.4
+   }
+  ],
+  "total_trades": 0
+ },
+ "BTCUSDT-1h": {
+  "bars": 33598,
+  "genomes": [
+   {
+    "signal": "sitting",
+    "filter": "none",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 14.26
+   },
+   {
+    "signal": "bounce",
+    "filter": "none",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 13.64
+   },
+   {
+    "signal": "bounce",
+    "filter": "trend",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 14.24
+   },
+   {
+    "signal": "bounce",
+    "filter": "trend",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 14.79
+   },
+   {
+    "signal": "sitting",
+    "filter": "none",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 14.32
+   },
+   {
+    "signal": "sitting",
+    "filter": "trend",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 14.9
+   }
+  ],
+  "total_trades": 0
+ },
+ "ETHUSDT-4h": {
+  "bars": 8399,
+  "genomes": [
+   {
+    "signal": "sitting",
+    "filter": "none",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 2.17
+   },
+   {
+    "signal": "bounce",
+    "filter": "none",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 2.04
+   },
+   {
+    "signal": "bounce",
+    "filter": "trend",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 2.15
+   },
+   {
+    "signal": "bounce",
+    "filter": "trend",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 2.32
+   },
+   {
+    "signal": "sitting",
+    "filter": "none",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 2.24
+   },
+   {
+    "signal": "sitting",
+    "filter": "trend",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 2.49
+   }
+  ],
+  "total_trades": 0
+ },
+ "ETHUSDT-1h": {
+  "bars": 33598,
+  "genomes": [
+   {
+    "signal": "sitting",
+    "filter": "none",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 14.3
+   },
+   {
+    "signal": "bounce",
+    "filter": "none",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 13.4
+   },
+   {
+    "signal": "bounce",
+    "filter": "trend",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 14.42
+   },
+   {
+    "signal": "bounce",
+    "filter": "trend",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 14.62
+   },
+   {
+    "signal": "sitting",
+    "filter": "none",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 14.32
+   },
+   {
+    "signal": "sitting",
+    "filter": "trend",
+    "trade_count": 0,
+    "net_return": 0.0,
+    "max_drawdown": 0.0,
+    "secs": 14.82
+   }
+  ],
+  "total_trades": 0
+ }
+}

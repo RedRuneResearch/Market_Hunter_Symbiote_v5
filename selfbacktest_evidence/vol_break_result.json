@@ -1,0 +1,496 @@
+{
+ "method": "census of the vol_break genome space, scored by the engine's own evaluator",
+ "caveat": "a census shows the space CAN trade; it is not a GA search and does not claim the optimiser finds the best point in it",
+ "universe": {
+  "asof": "2024-01",
+  "members": 88,
+  "delisted": 53,
+  "gate": {
+   "status": "PASS",
+   "method": "as-of universe with inactive assets",
+   "source": "binance_vision_monthly_klines_1h",
+   "inactive_declared": 53
+  }
+ },
+ "symbols": {
+  "BTCUSDT": {
+   "symbol": "BTCUSDT",
+   "bars": 8000,
+   "train_bars": 4350,
+   "samples": 30,
+   "seed": 42,
+   "fee_bps": 10.0,
+   "slippage_bps": 5.0,
+   "census": {
+    "with_any_trade": 23,
+    "of": 30,
+    "max_trades": 11,
+    "median_trades": 2.0,
+    "median_return": 0.0,
+    "best_return": 0.015003,
+    "worst_return": -0.015202
+   },
+   "champion": {
+    "spec": {
+     "signal": "vol_break",
+     "filter": "none",
+     "sizing": "fixed",
+     "exit": "fixed",
+     "params": {
+      "signal.lookback": 101,
+      "signal.range_bars": 4,
+      "signal.trend_bars": 7,
+      "signal.trend_sigma": 2.224651499279499,
+      "signal.range_sigma": 2.2244592690173812,
+      "signal.break_sigma": 0.6337293034441458,
+      "sizing.fraction": 0.03844913171087135,
+      "exit.stop": 0.03481335489335352,
+      "exit.target": 0.09726832668741749
+     }
+    },
+    "trades": 2,
+    "net_return": 0.002198,
+    "max_drawdown": 0.002134,
+    "win_rate": 0.5,
+    "engine_status": "REJECT",
+    "engine_failed_vetoes": [
+     "deflated_sharpe",
+     "neighbors",
+     "pbo",
+     "red_team",
+     "survivorship",
+     "validation_sample",
+     "wilson"
+    ],
+    "composite": null
+   },
+   "windows_run": 12,
+   "oos_trades": 2,
+   "is_trades": 2,
+   "oos_days": 4344,
+   "max_drawdown": 0.0015,
+   "base_total_return": 0.000449,
+   "stress_total_return": 0.000217,
+   "cost_stress_survives": true,
+   "wilson": {
+    "status": "FAIL",
+    "days": 4344,
+    "wins": 136,
+    "wilson_lower": 0.027244412532604637,
+    "mean_net": 2.8011671865510563e-05,
+    "worst_net": -0.0006294773554892386
+   },
+   "survivorship": {
+    "status": "FAIL",
+    "reason": "declared inactive tokens absent from sample: ACAUSDT, AEURUSDT, AKROUSDT, ALCXUSDT, ALPACAUSDT"
+   },
+   "failing_gates": [
+    "INSUFFICIENT_EVIDENCE:trades=2<100",
+    "WILSON:bound not met",
+    "SURVIVORSHIP:declared inactive tokens absent from sample: ACAUSDT, AEURUSDT, AKROUSDT, ALCXUSDT, ALPACAUSDT"
+   ],
+   "windows": [
+    {
+     "window": 0,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 1,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 2,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 3,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 4,
+     "is_trades": 0,
+     "oos_trades": 1,
+     "is_return": 0.0,
+     "oos_return": -0.000629,
+     "oos_dd": 0.000727
+    },
+    {
+     "window": 5,
+     "is_trades": 1,
+     "oos_trades": 0,
+     "is_return": -0.000629,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 6,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 7,
+     "is_trades": 0,
+     "oos_trades": 1,
+     "is_return": 0.0,
+     "oos_return": 0.001078,
+     "oos_dd": 0.0015
+    },
+    {
+     "window": 8,
+     "is_trades": 1,
+     "oos_trades": 0,
+     "is_return": 0.001078,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 9,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 10,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 11,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    }
+   ],
+   "cost_stress_windows": [
+    {
+     "window": 0,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 1,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 2,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 3,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 4,
+     "stress_trades": 1,
+     "stress_return": -0.000743
+    },
+    {
+     "window": 5,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 6,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 7,
+     "stress_trades": 1,
+     "stress_return": 0.00096
+    },
+    {
+     "window": 8,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 9,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 10,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 11,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    }
+   ],
+   "verdict": "INSUFFICIENT_EVIDENCE"
+  },
+  "ETHUSDT": {
+   "symbol": "ETHUSDT",
+   "bars": 8000,
+   "train_bars": 4350,
+   "samples": 30,
+   "seed": 42,
+   "fee_bps": 10.0,
+   "slippage_bps": 5.0,
+   "census": {
+    "with_any_trade": 17,
+    "of": 30,
+    "max_trades": 19,
+    "median_trades": 1.0,
+    "median_return": -0.000516,
+    "best_return": 0.001592,
+    "worst_return": -0.015787
+   },
+   "champion": {
+    "spec": {
+     "signal": "vol_break",
+     "filter": "none",
+     "sizing": "fixed",
+     "exit": "fixed",
+     "params": {
+      "signal.lookback": 101,
+      "signal.range_bars": 4,
+      "signal.trend_bars": 7,
+      "signal.trend_sigma": 2.224651499279499,
+      "signal.range_sigma": 2.2244592690173812,
+      "signal.break_sigma": 0.6337293034441458,
+      "sizing.fraction": 0.03844913171087135,
+      "exit.stop": 0.03481335489335352,
+      "exit.target": 0.09726832668741749
+     }
+    },
+    "trades": 2,
+    "net_return": -0.00286,
+    "max_drawdown": 0.003522,
+    "win_rate": 0.0,
+    "engine_status": "REJECT",
+    "engine_failed_vetoes": [
+     "deflated_sharpe",
+     "neighbors",
+     "pbo",
+     "positive_after_costs",
+     "red_team",
+     "survivorship",
+     "validation_sample",
+     "wilson"
+    ],
+    "composite": null
+   },
+   "windows_run": 12,
+   "oos_trades": 2,
+   "is_trades": 2,
+   "oos_days": 4344,
+   "max_drawdown": 0.003522,
+   "base_total_return": -0.002862,
+   "stress_total_return": -0.003048,
+   "cost_stress_survives": false,
+   "wilson": {
+    "status": "FAIL",
+    "days": 4344,
+    "wins": 56,
+    "wilson_lower": 0.010363698720714819,
+    "mean_net": -5.1629941106201706e-05,
+    "worst_net": -0.001431208518155258
+   },
+   "survivorship": {
+    "status": "FAIL",
+    "reason": "declared inactive tokens absent from sample: ACAUSDT, AEURUSDT, AKROUSDT, ALCXUSDT, ALPACAUSDT"
+   },
+   "failing_gates": [
+    "INSUFFICIENT_EVIDENCE:trades=2<100",
+    "NON_POSITIVE_RETURN:-0.002862",
+    "COST_STRESS_FAILS:2x=-0.003048",
+    "WILSON:bound not met",
+    "SURVIVORSHIP:declared inactive tokens absent from sample: ACAUSDT, AEURUSDT, AKROUSDT, ALCXUSDT, ALPACAUSDT"
+   ],
+   "windows": [
+    {
+     "window": 0,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 1,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 2,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 3,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 4,
+     "is_trades": 0,
+     "oos_trades": 1,
+     "is_return": 0.0,
+     "oos_return": -0.001431,
+     "oos_dd": 0.001431
+    },
+    {
+     "window": 5,
+     "is_trades": 1,
+     "oos_trades": 1,
+     "is_return": -0.001431,
+     "oos_return": -0.001431,
+     "oos_dd": 0.003522
+    },
+    {
+     "window": 6,
+     "is_trades": 1,
+     "oos_trades": 0,
+     "is_return": -0.001431,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 7,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 8,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 9,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 10,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    },
+    {
+     "window": 11,
+     "is_trades": 0,
+     "oos_trades": 0,
+     "is_return": 0.0,
+     "oos_return": 0.0,
+     "oos_dd": 0.0
+    }
+   ],
+   "cost_stress_windows": [
+    {
+     "window": 0,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 1,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 2,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 3,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 4,
+     "stress_trades": 1,
+     "stress_return": -0.001524
+    },
+    {
+     "window": 5,
+     "stress_trades": 1,
+     "stress_return": -0.001524
+    },
+    {
+     "window": 6,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 7,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 8,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 9,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 10,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    },
+    {
+     "window": 11,
+     "stress_trades": 0,
+     "stress_return": 0.0
+    }
+   ],
+   "verdict": "INSUFFICIENT_EVIDENCE"
+  }
+ }
+}

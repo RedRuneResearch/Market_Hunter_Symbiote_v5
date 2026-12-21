@@ -1,0 +1,456 @@
+{
+  "regimes": {
+    "1h:r-15edc80d": {
+      "excluded": {
+        "bounce": {
+          "failed_gates": [
+            "G4_oos_trade_count"
+          ],
+          "oos_metrics": {
+            "oos_n": 0,
+            "verdict": "FAIL"
+          },
+          "reason": "NO_TRADES / INSUFFICIENT_SAMPLE: v5 native bounce (7-12% breakout) failed to reach minimum sample",
+          "recorded_at": 1797801833.2826407,
+          "regime_label": "1h:r-15edc80d",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "bounce"
+        },
+        "vol_break": {
+          "failed_gates": [
+            "G1_holdout",
+            "G2_walk_forward",
+            "G3_oos_profit_factor",
+            "G4_oos_trade_count",
+            "G5_regime",
+            "G6_random_entry",
+            "G7_sign_consistency"
+          ],
+          "oos_metrics": {
+            "oos_ev": -0.010941,
+            "oos_n": 17,
+            "oos_pf": 0.5974,
+            "regime_name": "1h Strong Uptrend / High Volatility / Heavy Volume",
+            "verdict": "FAIL"
+          },
+          "reason": "FAIL (1h Strong Uptrend / High Volatility / Heavy Volume): OOS n=17, PF=0.60, EV=-1.09%",
+          "recorded_at": 1797801833.2826385,
+          "regime_label": "1h:r-15edc80d",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "vol_break"
+        }
+      },
+      "passed": {}
+    },
+    "1h:r-516deede": {
+      "excluded": {
+        "bounce": {
+          "failed_gates": [
+            "G4_oos_trade_count"
+          ],
+          "oos_metrics": {
+            "oos_n": 0,
+            "verdict": "FAIL"
+          },
+          "reason": "NO_TRADES / INSUFFICIENT_SAMPLE: v5 native bounce (7-12% breakout) failed to reach minimum sample",
+          "recorded_at": 1797801833.2826488,
+          "regime_label": "1h:r-516deede",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "bounce"
+        },
+        "vol_break": {
+          "failed_gates": [
+            "G3_oos_profit_factor",
+            "G4_oos_trade_count",
+            "G5_regime",
+            "G6_random_entry",
+            "G7_sign_consistency"
+          ],
+          "oos_metrics": {
+            "oos_ev": 0.000333,
+            "oos_n": 15,
+            "oos_pf": 1.0138,
+            "regime_name": "1h Strong Uptrend / Normal Volatility",
+            "verdict": "FAIL"
+          },
+          "reason": "FAIL (1h Strong Uptrend / Normal Volatility): OOS n=15, PF=1.01, EV=+0.03%",
+          "recorded_at": 1797801833.2826474,
+          "regime_label": "1h:r-516deede",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "vol_break"
+        }
+      },
+      "passed": {}
+    },
+    "1h:r-5c0147b5": {
+      "excluded": {
+        "bounce": {
+          "failed_gates": [
+            "G4_oos_trade_count"
+          ],
+          "oos_metrics": {
+            "oos_n": 0,
+            "verdict": "FAIL"
+          },
+          "reason": "NO_TRADES / INSUFFICIENT_SAMPLE: v5 native bounce (7-12% breakout) failed to reach minimum sample",
+          "recorded_at": 1797801833.2826552,
+          "regime_label": "1h:r-5c0147b5",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "bounce"
+        },
+        "vol_break": {
+          "failed_gates": [
+            "G2_walk_forward",
+            "G3_oos_profit_factor",
+            "G5_regime",
+            "G6_random_entry",
+            "G7_sign_consistency"
+          ],
+          "oos_metrics": {
+            "oos_ev": -0.000792,
+            "oos_n": 58,
+            "oos_pf": 0.9669,
+            "regime_name": "1h Strong Uptrend / Normal Volatility / Heavy Volume",
+            "verdict": "FAIL"
+          },
+          "reason": "FAIL (1h Strong Uptrend / Normal Volatility / Heavy Volume): OOS n=58, PF=0.97, EV=-0.08%",
+          "recorded_at": 1797801833.282654,
+          "regime_label": "1h:r-5c0147b5",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "vol_break"
+        }
+      },
+      "passed": {}
+    },
+    "1h:r-79dcc754": {
+      "excluded": {
+        "bounce": {
+          "failed_gates": [
+            "G4_oos_trade_count"
+          ],
+          "oos_metrics": {
+            "oos_n": 0,
+            "verdict": "FAIL"
+          },
+          "reason": "NO_TRADES / INSUFFICIENT_SAMPLE: v5 native bounce (7-12% breakout) failed to reach minimum sample",
+          "recorded_at": 1797801833.2826614,
+          "regime_label": "1h:r-79dcc754",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "bounce"
+        },
+        "vol_break": {
+          "failed_gates": [
+            "G2_walk_forward",
+            "G3_oos_profit_factor",
+            "G5_regime",
+            "G6_random_entry",
+            "G7_sign_consistency"
+          ],
+          "oos_metrics": {
+            "oos_ev": -0.005193,
+            "oos_n": 63,
+            "oos_pf": 0.7778,
+            "regime_name": "1h Strong Uptrend / Quiet / Heavy Volume",
+            "verdict": "FAIL"
+          },
+          "reason": "FAIL (1h Strong Uptrend / Quiet / Heavy Volume): OOS n=63, PF=0.78, EV=-0.52%",
+          "recorded_at": 1797801833.2826598,
+          "regime_label": "1h:r-79dcc754",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "vol_break"
+        }
+      },
+      "passed": {}
+    },
+    "DOWN_TREND": {
+      "excluded": {
+        "bounce": {
+          "failed_gates": [
+            "G4_oos_trade_count"
+          ],
+          "oos_metrics": {
+            "oos_ev": 0.092,
+            "oos_n": 1,
+            "oos_pf": null,
+            "variant": "bounce_native_mid",
+            "verdict": "NOT_SCOREABLE"
+          },
+          "reason": "NOT_SCOREABLE (bounce_native_mid): OOS n=1",
+          "recorded_at": 1797801833.2825975,
+          "regime_label": "DOWN_TREND",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "bounce"
+        },
+        "vol_break": {
+          "failed_gates": [
+            "G2_walk_forward",
+            "G3_oos_profit_factor",
+            "G5_regime",
+            "G6_random_entry",
+            "G7_sign_consistency"
+          ],
+          "oos_metrics": {
+            "oos_ev": 0.000786,
+            "oos_n": 136,
+            "oos_pf": 1.0349,
+            "variant": "vol_break_active",
+            "verdict": "FAIL"
+          },
+          "reason": "FAIL (vol_break_active): OOS n=136, PF=1.03, EV=+0.08%",
+          "recorded_at": 1797801833.2825916,
+          "regime_label": "DOWN_TREND",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "vol_break"
+        }
+      },
+      "passed": {}
+    },
+    "DOWN_VOLATILE": {
+      "excluded": {
+        "bounce": {
+          "failed_gates": [
+            "G1_holdout",
+            "G3_oos_profit_factor",
+            "G4_oos_trade_count",
+            "G5_regime",
+            "G7_sign_consistency",
+            "G9_monte_carlo_dd"
+          ],
+          "oos_metrics": {
+            "oos_ev": -0.033,
+            "oos_n": 2,
+            "oos_pf": 0.0,
+            "variant": "bounce_native_floor",
+            "verdict": "FAIL"
+          },
+          "reason": "FAIL (bounce_native_floor): OOS n=2, PF=0.00, EV=-3.30%",
+          "recorded_at": 1797801833.2826123,
+          "regime_label": "DOWN_VOLATILE",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "bounce"
+        },
+        "vol_break": {
+          "failed_gates": [
+            "G2_walk_forward",
+            "G3_oos_profit_factor",
+            "G5_regime",
+            "G6_random_entry",
+            "G7_sign_consistency",
+            "G9_monte_carlo_dd"
+          ],
+          "oos_metrics": {
+            "oos_ev": -0.004974,
+            "oos_n": 109,
+            "oos_pf": 0.7996,
+            "variant": "vol_break_active",
+            "verdict": "FAIL"
+          },
+          "reason": "FAIL (vol_break_active): OOS n=109, PF=0.80, EV=-0.50%",
+          "recorded_at": 1797801833.2826047,
+          "regime_label": "DOWN_VOLATILE",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "vol_break"
+        }
+      },
+      "passed": {}
+    },
+    "RANGE": {
+      "excluded": {
+        "bounce": {
+          "failed_gates": [
+            "G3_oos_profit_factor",
+            "G4_oos_trade_count",
+            "G5_regime",
+            "G7_sign_consistency",
+            "G9_monte_carlo_dd"
+          ],
+          "oos_metrics": {
+            "oos_ev": -0.00175,
+            "oos_n": 8,
+            "oos_pf": 0.9293,
+            "variant": "bounce_native_floor",
+            "verdict": "FAIL"
+          },
+          "reason": "FAIL (bounce_native_floor): OOS n=8, PF=0.93, EV=-0.18%",
+          "recorded_at": 1797801833.2825804,
+          "regime_label": "RANGE",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "bounce"
+        },
+        "range_mean_reversion": {
+          "failed_gates": [
+            "G3_oos_profit_factor",
+            "G5_regime",
+            "G6_random_entry",
+            "G9_monte_carlo_dd"
+          ],
+          "oos_metrics": {
+            "oos_ev": -0.0049,
+            "oos_n": 5732,
+            "oos_pf": 0.71,
+            "verdict": "FAIL"
+          },
+          "reason": "FAIL (Dec 17 2020-2026 majors test): OOS n=5732, PF=0.71, EV=-0.49% (negative even pre-cost)",
+          "recorded_at": 1797801833.282583,
+          "regime_label": "RANGE",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "range_mean_reversion"
+        },
+        "vol_break": {
+          "failed_gates": [
+            "G2_walk_forward",
+            "G3_oos_profit_factor",
+            "G6_random_entry",
+            "G7_sign_consistency",
+            "G9_monte_carlo_dd"
+          ],
+          "oos_metrics": {
+            "oos_ev": 0.002543,
+            "oos_n": 658,
+            "oos_pf": 1.1177,
+            "variant": "vol_break_active",
+            "verdict": "FAIL"
+          },
+          "reason": "FAIL (vol_break_active): OOS n=658, PF=1.12, EV=+0.25%",
+          "recorded_at": 1797801833.282573,
+          "regime_label": "RANGE",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "vol_break"
+        }
+      },
+      "passed": {}
+    },
+    "THIN": {
+      "excluded": {
+        "bounce": {
+          "failed_gates": [
+            "G4_oos_trade_count"
+          ],
+          "oos_metrics": {
+            "oos_ev": null,
+            "oos_n": 0,
+            "oos_pf": null,
+            "variant": "bounce_native_mid",
+            "verdict": "NO_TRADES"
+          },
+          "reason": "NO_TRADES (bounce_native_mid): OOS n=0",
+          "recorded_at": 1797801833.2826235,
+          "regime_label": "THIN",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "bounce"
+        },
+        "vol_break": {
+          "failed_gates": [
+            "G2_walk_forward"
+          ],
+          "oos_metrics": {
+            "oos_ev": 0.009052,
+            "oos_n": 286,
+            "oos_pf": 1.4692,
+            "variant": "vol_break_active",
+            "verdict": "CONDITIONAL"
+          },
+          "reason": "CONDITIONAL (vol_break_active): OOS n=286, PF=1.47, EV=+0.91%",
+          "recorded_at": 1797801833.2826192,
+          "regime_label": "THIN",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "vol_break"
+        }
+      },
+      "passed": {}
+    },
+    "UP_TREND": {
+      "excluded": {
+        "bounce": {
+          "failed_gates": [
+            "G1_holdout",
+            "G3_oos_profit_factor",
+            "G4_oos_trade_count",
+            "G5_regime",
+            "G7_sign_consistency",
+            "G9_monte_carlo_dd"
+          ],
+          "oos_metrics": {
+            "oos_ev": -0.033,
+            "oos_n": 2,
+            "oos_pf": 0.0,
+            "variant": "bounce_native_floor",
+            "verdict": "FAIL"
+          },
+          "reason": "FAIL (bounce_native_floor): OOS n=2, PF=0.00, EV=-3.30%",
+          "recorded_at": 1797801833.2825437,
+          "regime_label": "UP_TREND",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "bounce"
+        },
+        "vol_break": {
+          "failed_gates": [
+            "G2_walk_forward",
+            "G7_sign_consistency"
+          ],
+          "oos_metrics": {
+            "oos_ev": 0.006834,
+            "oos_n": 391,
+            "oos_pf": 1.3135,
+            "variant": "vol_break_active",
+            "verdict": "FAIL"
+          },
+          "reason": "FAIL (vol_break_active): OOS n=391, PF=1.31, EV=+0.68%",
+          "recorded_at": 1797801833.2825222,
+          "regime_label": "UP_TREND",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "vol_break"
+        }
+      },
+      "passed": {}
+    },
+    "UP_VOLATILE": {
+      "excluded": {
+        "bounce": {
+          "failed_gates": [
+            "G1_holdout",
+            "G2_walk_forward",
+            "G4_oos_trade_count",
+            "G5_regime",
+            "G7_sign_consistency"
+          ],
+          "oos_metrics": {
+            "oos_ev": 0.01075,
+            "oos_n": 20,
+            "oos_pf": 1.5012,
+            "variant": "bounce_native_floor",
+            "verdict": "FAIL"
+          },
+          "reason": "FAIL (bounce_native_floor): OOS n=20, PF=1.50, EV=+1.07%",
+          "recorded_at": 1797801833.2825646,
+          "regime_label": "UP_VOLATILE",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "bounce"
+        },
+        "vol_break": {
+          "failed_gates": [
+            "G2_walk_forward",
+            "G3_oos_profit_factor",
+            "G7_sign_consistency",
+            "G9_monte_carlo_dd"
+          ],
+          "oos_metrics": {
+            "oos_ev": 0.004376,
+            "oos_n": 338,
+            "oos_pf": 1.1914,
+            "variant": "vol_break_active",
+            "verdict": "FAIL"
+          },
+          "reason": "FAIL (vol_break_active): OOS n=338, PF=1.19, EV=+0.44%",
+          "recorded_at": 1797801833.2825558,
+          "regime_label": "UP_VOLATILE",
+          "status": "DO_NOT_RUN",
+          "strategy_family": "vol_break"
+        }
+      },
+      "passed": {}
+    }
+  },
+  "schema": "regime_exclusions/1",
+  "updated_at": 1797801833.282662
+}

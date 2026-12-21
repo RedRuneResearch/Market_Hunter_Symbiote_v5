@@ -1,0 +1,3 @@
+files checked: 6
+violations: NONE
+VERDICT: PASS

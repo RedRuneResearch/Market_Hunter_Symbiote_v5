@@ -1,0 +1,28 @@
+{
+  "generations": [
+    1,
+    2,
+    3
+  ],
+  "veto_rates": [
+    0.8125,
+    0.6875,
+    0.4375
+  ],
+  "best_three": [
+    "g-9e9486b7cf6c",
+    "g-9be6dcc01139",
+    "g-6e593c4adccc"
+  ],
+  "report_paths": [
+    "state/reports/gen-1.md",
+    "state/reports/gen-2.md",
+    "state/reports/gen-3.md"
+  ],
+  "packet": "HEAD_OF_DESK_PROPOSAL/1.0.0",
+  "proposals": [
+    "P-NEW-g-9e9486b7cf6c",
+    "P-NEW-g-9be6dcc01139",
+    "P-NEW-g-6e593c4adccc"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "costs": {
+    "min_fee_bps": 10.0,
+    "min_slippage_bps": 5.0,
+    "max_fee_bps": 2000.0,
+    "max_slippage_bps": 2000.0,
+    "stress_multiplier": 2.0,
+    "note": "Owner-set floor. A genome evaluated below either floor is refused before scoring."
+  },
+  "composite": {
+    "weights": {
+      "deflated_sharpe": 0.3,
+      "win_rate": 0.15,
+      "cost_realism": 0.2,
+      "robustness": 0.2,
+      "simplicity": 0.15
+    },
+    "min_score": 0.0,
+    "note": "Ranking metric among veto survivors. Never a substitute for the veto set."
+  },
+  "pbo": {
+    "max_pbo": 0.5,
+    "max_upper_95": 0.5,
+    "min_candidates": 8,
+    "min_blocks": 8,
+    "min_trials": 20,
+    "tie_break": "lexicographic"
+  },
+  "holdout": {
+    "lock_scope": "period_per_genome",
+    "one_period_per_genome": true,
+    "note": "A period may be spent once per genome; a genome may spend one period. Later genomes may reuse the same period."
+  },
+  "red_team": {
+    "required_fixtures": 10,
+    "require_control": true,
+    "note": "At least one CLEAR control fixture is required so a KILL-everything auditor cannot pass."
+  },
+  "frozen_policy": {
+    "max_risk_per_trade_pct": 1.0,
+    "max_daily_loss_pct": 3.0,
+    "max_position_pct": 7.0,
+    "auto_promote": false,
+    "agents_hold_keys": false,
+    "mode": "paper_only",
+    "registry_write_scope": [
+      "strategy_genome"
+    ],
+    "requires_signature_for": [
+      "sign_transaction",
+      "move_funds",
+      "change_risk_limit",
+      "promote_genome"
+    ],
+    "pre_approved_exception": [
+      "rug_emergency_dump"
+    ],
+    "emergency_dump_max_size": "25%"
+  }
+}

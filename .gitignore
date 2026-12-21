@@ -1,0 +1,29 @@
+# Market Hunter data cache (re-downloaded from public data.binance.vision)
+hunter/cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Secrets / local config
+.env
+.env.*
+*.pem
+*.key
+
+# Runtime state written by the engine
+state/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
